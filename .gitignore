@@ -1,0 +1,36 @@
+# Python / Backend
+**/__pycache__/
+*.py[cod]
+*$py.class
+**/.venv/
+**/venv/
+**/env/
+**/ENV/
+
+# Databases & Dynamic Files
+**/chatbot.db
+**/chatbot.db-journal
+backend/*.csv
+backend/sessions.json
+
+# Node.js / Frontend
+**/node_modules/
+**/dist/
+**/build/
+.npm
+**/.eslintcache
+**/package-lock.json (Optional, but usually kept)
+
+# Environment Variables (Keep your secrets safe!)
+**/.env
+**/.env.local
+**/.env.*.local
+
+# IDEs & System
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
